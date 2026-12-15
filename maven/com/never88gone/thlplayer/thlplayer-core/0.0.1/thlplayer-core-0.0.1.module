@@ -1,0 +1,67 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.never88gone.thlplayer",
+    "module": "thlplayer-core",
+    "version": "0.0.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.5"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "thlplayer-core-0.0.1.aar",
+          "url": "thlplayer-core-0.0.1.aar",
+          "size": 11310684,
+          "sha512": "41f2363d9bea454a1f677d4e36726bd54cf084ce8910de184f903f4395464d5e1b181d22d27449e7e5f8eeca276af1d6ae9d43e4375c10e408e25e5a5c9f7b15",
+          "sha256": "447ab03e71a0b16d0ed2366397892e89681db1514064e530a1e3da0746e1886f",
+          "sha1": "ade3d481004ae0a54a6573b2b971f9ca9cd01882",
+          "md5": "cf18f4bd305f41d4d83629944c8b1a83"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.annotation",
+          "module": "annotation",
+          "version": {
+            "requires": "1.7.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "thlplayer-core-0.0.1.aar",
+          "url": "thlplayer-core-0.0.1.aar",
+          "size": 11310684,
+          "sha512": "41f2363d9bea454a1f677d4e36726bd54cf084ce8910de184f903f4395464d5e1b181d22d27449e7e5f8eeca276af1d6ae9d43e4375c10e408e25e5a5c9f7b15",
+          "sha256": "447ab03e71a0b16d0ed2366397892e89681db1514064e530a1e3da0746e1886f",
+          "sha1": "ade3d481004ae0a54a6573b2b971f9ca9cd01882",
+          "md5": "cf18f4bd305f41d4d83629944c8b1a83"
+        }
+      ]
+    }
+  ]
+}

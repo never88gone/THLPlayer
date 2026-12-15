@@ -1,0 +1,83 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.never88gone.thlplayer",
+    "module": "thlplayer-java",
+    "version": "0.0.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.5"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "com.never88gone.thlplayer",
+          "module": "thlplayer-core",
+          "version": {
+            "requires": "0.0.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "thlplayer-java-0.0.1.aar",
+          "url": "thlplayer-java-0.0.1.aar",
+          "size": 70960,
+          "sha512": "e530f32743b84b5e46e2ed45bb5509c8a78b7cbb61ab667559d199180e66113e2c17d1d9880df387572ffde64661497850a29d744f70a5f25312e10e302c1f82",
+          "sha256": "427b36c3663b8ebdbae8b6e56a189ca36c629ce158446dee4383b364668ae4ad",
+          "sha1": "dfb4166c2fbe5fe7240304c56e5f2c8717896b62",
+          "md5": "7579f6c1eddb434b0dd6450cb6f0c53b"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.annotation",
+          "module": "annotation",
+          "version": {
+            "requires": "1.7.0"
+          }
+        },
+        {
+          "group": "com.never88gone.thlplayer",
+          "module": "thlplayer-core",
+          "version": {
+            "requires": "0.0.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "thlplayer-java-0.0.1.aar",
+          "url": "thlplayer-java-0.0.1.aar",
+          "size": 70960,
+          "sha512": "e530f32743b84b5e46e2ed45bb5509c8a78b7cbb61ab667559d199180e66113e2c17d1d9880df387572ffde64661497850a29d744f70a5f25312e10e302c1f82",
+          "sha256": "427b36c3663b8ebdbae8b6e56a189ca36c629ce158446dee4383b364668ae4ad",
+          "sha1": "dfb4166c2fbe5fe7240304c56e5f2c8717896b62",
+          "md5": "7579f6c1eddb434b0dd6450cb6f0c53b"
+        }
+      ]
+    }
+  ]
+}

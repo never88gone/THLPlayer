@@ -1,0 +1,90 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.never88gone.thlplayer",
+    "module": "thlplayer-widget",
+    "version": "0.0.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.5"
+    }
+  },
+  "variants": [
+    {
+      "name": "releaseVariantReleaseApiPublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "com.never88gone.thlplayer",
+          "module": "thlplayer-java",
+          "version": {
+            "requires": "0.0.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "thlplayer-widget-0.0.1.aar",
+          "url": "thlplayer-widget-0.0.1.aar",
+          "size": 53789,
+          "sha512": "440ed204c3e44dd0dcb4288bde37e5025c3798a69d3284f1421b4759c302f7596793b2fa6a1ff03eacd28266959a81e6383bf0529c7aa3ca84598fa670c0e56c",
+          "sha256": "2fa5f0a9963b91acf73c8d3a441dfe5d66f4f3702ac3b19854b6b4aefaa76bb4",
+          "sha1": "5d7a570c8f0413a5b48088ab5d5d205749981af0",
+          "md5": "2400e3318a1b2dd81ef36b5b02b0a67b"
+        }
+      ]
+    },
+    {
+      "name": "releaseVariantReleaseRuntimePublication",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "androidx.annotation",
+          "module": "annotation",
+          "version": {
+            "requires": "1.7.0"
+          }
+        },
+        {
+          "group": "androidx.appcompat",
+          "module": "appcompat",
+          "version": {
+            "requires": "1.6.1"
+          }
+        },
+        {
+          "group": "com.never88gone.thlplayer",
+          "module": "thlplayer-java",
+          "version": {
+            "requires": "0.0.1"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "thlplayer-widget-0.0.1.aar",
+          "url": "thlplayer-widget-0.0.1.aar",
+          "size": 53789,
+          "sha512": "440ed204c3e44dd0dcb4288bde37e5025c3798a69d3284f1421b4759c302f7596793b2fa6a1ff03eacd28266959a81e6383bf0529c7aa3ca84598fa670c0e56c",
+          "sha256": "2fa5f0a9963b91acf73c8d3a441dfe5d66f4f3702ac3b19854b6b4aefaa76bb4",
+          "sha1": "5d7a570c8f0413a5b48088ab5d5d205749981af0",
+          "md5": "2400e3318a1b2dd81ef36b5b02b0a67b"
+        }
+      ]
+    }
+  ]
+}
