@@ -11,7 +11,7 @@ Pod::Spec.new do |s|
   s.author           = { 'never88gone' => 'never88gone@gmail.com' }
   s.source           = {
     :http => 'https://github.com/never88gone/THLPlayer/releases/download/0.0.1/THLPlayer.xcframework.zip',
-    :sha256 => 'e15684b5657470dcbe833093f5ac3e0f052a2b8af62da2f073d52f94693a540b',
+    :sha256 => 'a77d061dc6e91bdfd6bf369d56be7b197e763ccc75f55314d23507108adb837f',
     :flatten => false
   }
 
