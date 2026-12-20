@@ -18,7 +18,7 @@ let package = Package(
         .binaryTarget(
             name: "THLPlayer",
             url: "https://github.com/never88gone/THLPlayer/releases/download/0.0.1/THLPlayer.xcframework.zip",
-            checksum: "c915f784dea873382d44de9d88756a89aff34faf7284597f0713d721f544ebf0"
+            checksum: "d4f686b67ede1d1d0f89d7c4e775e131776e993bce63ffd1ef28b5db5352ac1f"
         )
     ]
 )

@@ -25,7 +25,20 @@ final class THLPlayerSession: NSObject, FlutterTexture, FlutterStreamHandler {
     private var renderedFrameCount: UInt64 = 0
     private var foregroundRecoveryWorkItem: DispatchWorkItem?
     private var lastTimedText = ""
-    private static var globalPcmTapEnabled = false
+    private static var _globalPcmTapEnabled = false
+    private static let globalPcmTapLock = NSLock()
+
+    static var isGlobalPcmTapEnabled: Bool {
+        globalPcmTapLock.lock()
+        defer { globalPcmTapLock.unlock() }
+        return _globalPcmTapEnabled
+    }
+
+    static func setGlobalPcmTapEnabled(_ enabled: Bool) {
+        globalPcmTapLock.lock()
+        _globalPcmTapEnabled = enabled
+        globalPcmTapLock.unlock()
+    }
 
     init(
         playerId: Int64,
@@ -94,7 +107,7 @@ final class THLPlayerSession: NSObject, FlutterTexture, FlutterStreamHandler {
             ])
         }
 
-        if Self.globalPcmTapEnabled {
+        if Self.isGlobalPcmTapEnabled {
             applyAudioPcmTap(enabled: true)
         }
         registerNotifications()
@@ -473,7 +486,7 @@ final class THLPlayerSession: NSObject, FlutterTexture, FlutterStreamHandler {
     @objc private func onGlobalPcmTapToggled(_ note: Notification) {
         guard !isDisposed else { return }
         let enabled = (note.userInfo?["enabled"] as? Bool) ?? false
-        Self.globalPcmTapEnabled = enabled
+        Self.setGlobalPcmTapEnabled(enabled)
         applyAudioPcmTap(enabled: enabled)
     }
 
@@ -572,7 +585,7 @@ final class THLPlayerSession: NSObject, FlutterTexture, FlutterStreamHandler {
     }
 
     @objc private func onPrepared(_ note: Notification) {
-        if Self.globalPcmTapEnabled {
+        if Self.isGlobalPcmTapEnabled {
             applyAudioPcmTap(enabled: true)
         }
         let durMs = durationMs()

@@ -6,6 +6,7 @@ public class ThlplayerPlugin: NSObject, FlutterPlugin {
     private let registrar: FlutterPluginRegistrar
     private var sessions: [Int64: THLPlayerSession] = [:]
     private var nextPlayerId: Int64 = 1
+    private var pcmTapObserver: NSObjectProtocol?
 
     public static func register(with registrar: FlutterPluginRegistrar) {
         let channel = FlutterMethodChannel(name: "thlplayer", binaryMessenger: registrar.messenger())
@@ -16,9 +17,21 @@ public class ThlplayerPlugin: NSObject, FlutterPlugin {
     init(registrar: FlutterPluginRegistrar) {
         self.registrar = registrar
         super.init()
+        pcmTapObserver = NotificationCenter.default.addObserver(
+            forName: Notification.Name("THLPlayerSetAudioPcmTapEnabled"),
+            object: nil,
+            queue: nil
+        ) { note in
+            let enabled = (note.userInfo?["enabled"] as? Bool) ?? false
+            THLPlayerSession.setGlobalPcmTapEnabled(enabled)
+        }
     }
 
     deinit {
+        if let obs = pcmTapObserver {
+            NotificationCenter.default.removeObserver(obs)
+            pcmTapObserver = nil
+        }
         for session in sessions.values {
             session.dispose()
         }
